@@ -1,8 +1,8 @@
 class CpuWidget < Formula
   desc "macOS desktop widget that shows the processes using the most CPU"
   homepage "https://github.com/morrid0/cpu-widget"
-  url "https://github.com/morrid0/cpu-widget/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "dd0368352e0888dd198157d9a1e9e1ffc3ce0b39bb6e2485201f890c9aac5efc"
+  url "https://github.com/morrid0/cpu-widget/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "d80e2f65a0ca601fed6688b507e3c42ad79e11069dbb8b66f5c4876dd1ce6db0"
 
   depends_on :macos
 
