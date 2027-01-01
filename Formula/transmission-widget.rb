@@ -4,8 +4,8 @@ class TransmissionWidget < Formula
   # The repository is private, so it is cloned with your SSH key.
   url "git@github.com:morrid0/transmission-widget.git",
       using:    :git,
-      tag:      "v1.0.2",
-      revision: "545828fc1452435549e4387f732a7bd9f31036bc"
+      tag:      "v1.1.0",
+      revision: "cb443a53ba4a57d71ad4fd9e858d87347f36f265"
 
   depends_on "cmake" => :build
   depends_on "ninja" => :build
